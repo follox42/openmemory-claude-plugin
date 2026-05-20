@@ -1,0 +1,8 @@
+{
+  "name": "openmemory",
+  "version": "0.2.0",
+  "description": "OpenMemory layer for Codex — self-hosted fork of the official Mem0 plugin",
+  "author": { "name": "Nolann Flavien", "email": "nolann42400@gmail.com" },
+  "homepage": "https://github.com/follox42/openmemory-claude-plugin",
+  "license": "Apache-2.0"
+}

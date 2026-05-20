@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openmemory": {
+      "type": "http",
+      "url": "https://mcp-memory.nocode18.com/mcp/claude-code/http/${OPENMEMORY_USER_ID:-nolann}"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "openmemory": {
+      "url": "https://mcp-memory.nocode18.com/mcp/codex/http/${OPENMEMORY_USER_ID:-nolann}"
+    }
+  }
+}

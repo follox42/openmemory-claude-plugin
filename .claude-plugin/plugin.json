@@ -1,0 +1,14 @@
+{
+  "name": "openmemory",
+  "version": "0.2.0",
+  "description": "OpenMemory layer for AI workflows. Fork of the official Mem0 plugin (Apache-2.0), routed to a self-hosted OpenMemory backend instead of the Mem0 Cloud Platform.",
+  "author": {
+    "name": "Nolann Flavien",
+    "email": "nolann42400@gmail.com",
+    "url": "https://github.com/follox42"
+  },
+  "homepage": "https://github.com/follox42/openmemory-claude-plugin",
+  "repository": "https://github.com/follox42/openmemory-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["memory", "personalization", "mcp", "semantic-search", "self-hosted", "openmemory", "mem0"]
+}
